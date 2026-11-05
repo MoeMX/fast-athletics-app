@@ -91,6 +91,14 @@
   ],
   "schedule": [
     {
+      "title": "The Galleria Games (Indoor)",
+      "date": "12/19/26",
+      "location": "Birmingham, AL",
+      "status": "upcoming",
+      "badge_label": "",
+      "results_link": ""
+    },
+    {
       "title": "Christian Competition Track Club",
       "date": "5/2/26",
       "location": "Little Rock, AR",
