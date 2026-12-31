@@ -94,6 +94,14 @@
       "title": "The Galleria Games (Indoor)",
       "date": "12/19/26",
       "location": "Birmingham, AL",
+      "status": "results",
+      "badge_label": "",
+      "results_link": ""
+    },
+    {
+      "title": "All-Comers Meet",
+      "date": "1/9/27",
+      "location": "Cape Girardeau, MO",
       "status": "upcoming",
       "badge_label": "",
       "results_link": ""
